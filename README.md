@@ -2,6 +2,16 @@
 
 Upload a PDF, ask questions about it, and see which pages each answer came from.
 
+**Live demo:** https://rag-pdf-assistant-2huoypucxzvhag6obwdqgr.streamlit.app/
+
+> Please don't upload personal or confidential documents. The app may take a moment to wake up if it hasn't been used recently.
+
+![Screenshot of the app answering a question with its sources](images/app_screenshot.png)
+
+## Tech stack
+
+Python, Streamlit, pdfplumber, Sentence Transformers, FAISS, Gemini API
+
 ## How it works
 
 1. `pdfplumber` extracts the text page by page.
