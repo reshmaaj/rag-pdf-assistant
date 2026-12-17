@@ -14,6 +14,7 @@ st.set_page_config(page_title="PDF RAG Assistant", layout="wide")
 
 st.title("PDF RAG Assistant")
 st.write("Upload a PDF and ask questions about its content.")
+st.caption("Demo app: please don't upload personal or confidential documents.")
 
 
 def show_sources(sources):
